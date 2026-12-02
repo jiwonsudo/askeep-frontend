@@ -2,7 +2,7 @@
 
 <img src="src/assets/landing-mascot.png" width="96" alt="ASKeep">
 
-# ASKeep · 애스킵
+# ASKeep · 애즈킵
 
 **Ask freely, Keep forever.**<br>
 발표 질문을 모으고, AI가 발표 자료로 먼저 답하고, 끝난 세션은 지식으로 남기는 발표 Q&A 서비스
